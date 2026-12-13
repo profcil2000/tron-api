@@ -14,7 +14,7 @@ else
   echo "unknown net type" > logs/error.log
 fi
 
-if [[ "offline" == $RUN_MODE ]]; then
+if [[ "online" == $RUN_MODE ]]; then
   CONFIG_FILE="conf/offline.conf"
 fi
 
