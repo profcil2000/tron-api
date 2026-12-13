@@ -15,7 +15,7 @@ else
 fi
 
 if [[ "online" == $RUN_MODE ]]; then
-  CONFIG_FILE="conf/offline.conf"
+  CONFIG_FILE="conf/online.conf"
 fi
 
 exec java $JVM_OPTIONS -jar $JAR_NAME -d $DATA_DIR -c $CONFIG_FILE $TRON_OPTIONS
