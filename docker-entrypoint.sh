@@ -14,8 +14,8 @@ else
   echo "unknown net type" > logs/error.log
 fi
 
-if [[ "online" == $RUN_MODE ]]; then
-  CONFIG_FILE="conf/online.conf"
+if [[ "offline" == $RUN_MODE ]]; then
+  CONFIG_FILE="conf/offline.conf"
 fi
 
 exec java $JVM_OPTIONS -jar $JAR_NAME -d $DATA_DIR -c $CONFIG_FILE $TRON_OPTIONS
